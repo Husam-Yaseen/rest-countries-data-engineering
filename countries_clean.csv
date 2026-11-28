@@ -1,0 +1,255 @@
+country,code,region,population,area_km2,languages,currencies,borders,code_missing
+Abkhazia,,Asia,244236,8665,Abkhaz | Russian,RUB,GEO | RUS,yes
+Afghanistan,AFG,Asia,43844000,652230,Dari | Pashto | Turkmen,AFN,IRN | PAK | TKM | UZB | TJK | CHN,no
+Albania,ALB,Europe,2335930,28748,Albanian,ALL,MNE | GRC | MKD | UNK,no
+Algeria,DZA,Africa,47400000,2381741,Arabic,DZD,TUN | LBY | NER | ESH | MRT | MLI | MAR,no
+American Samoa,ASM,Oceania,43268,199,English | Samoan,USD,,no
+Andorra,AND,Europe,90105,468,Catalan,EUR,FRA | ESP,no
+Angola,AGO,Africa,38778554,1246700,Portuguese,AOA,COG | COD | ZMB | NAM,no
+Anguilla,AIA,Americas,16010,91,English,XCD,,no
+Antarctica,ATA,Antarctic,1300,14000000,,,,no
+Antigua and Barbuda,ATG,Americas,106365,442,English,XCD,,no
+Argentina,ARG,Americas,46466688,2780400,Guarani | Spanish,ARS,BOL | BRA | CHL | PRY | URY,no
+Armenia,ARM,Asia,3103900,29743,Armenian,AMD,AZE | GEO | IRN | TUR,no
+Aruba,ABW,Americas,110625,180,Dutch | Papiamento,AWG,,no
+Australia,AUS,Oceania,27921150,7692024,English,AUD,,no
+Austria,AUT,Europe,9217573,83871,German,EUR,CZE | DEU | HUN | ITA | LIE | SVK | SVN | CHE,no
+Azerbaijan,AZE,Asia,10273450,86600,Azerbaijani,AZN,ARM | GEO | IRN | RUS | TUR,no
+Bahamas,BHS,Americas,398165,13943,English,BSD | USD,,no
+Bahrain,BHR,Asia,1603260,765,Arabic,BHD,,no
+Bangladesh,BGD,Asia,169828911,147570,Bengali,BDT,MMR | IND,no
+Barbados,BRB,Americas,261692,430,English,BBD,,no
+Belarus,BLR,Europe,9056080,207600,Belarusian | Russian,BYN,LVA | LTU | POL | RUS | UKR,no
+Belgium,BEL,Europe,11942772,30528,German | French | Dutch,EUR,FRA | DEU | LUX | NLD,no
+Belize,BLZ,Americas,418982,22966,Belize Kriol | English | Spanish,BZD,GTM | MEX,no
+Benin,BEN,Africa,13551992,112622,French,XOF,BFA | NER | NGA | TGO,no
+Bermuda,BMU,Americas,64055,54,English,BMD,,no
+Bhutan,BTN,Asia,790718,38394,Dzongkha,BTN | INR,CHN | IND,no
+Bolivia,BOL,Americas,11365333,1098581,Aymara | Guarani | Quechua | Spanish,BOB,ARG | BRA | CHL | PRY | PER,no
+Bosnia and Herzegovina,BIH,Europe,3412000,51209,Bosnian | Croatian | Serbian,BAM,HRV | MNE | SRB,no
+Botswana,BWA,Africa,2515633,582000,English | Tswana,BWP,NAM | ZAF | ZMB | ZWE,no
+Bouvet Island,BVT,Antarctic,0,49,Norwegian,,,no
+Brazil,BRA,Americas,214211951,8515767,Portuguese,BRL,ARG | BOL | COL | GUF | GUY | PRY | PER | SUR | URY | VEN,no
+British Indian Ocean Territory,IOT,Africa,2000,60,English,USD,,no
+British Virgin Islands,VGB,Americas,38984,151,English,USD,,no
+Brunei,BRN,Asia,458600,5765,Malay,BND | SGD,MYS,no
+Bulgaria,BGR,Europe,6423207,110879,Bulgarian,EUR,GRC | MKD | ROU | SRB | TUR,no
+Burkina Faso,BFA,Africa,22489126,272967,French,XOF,BEN | CIV | GHA | MLI | NER | TGO,no
+Burundi,BDI,Africa,12332788,27834,French | Rundi,BIF,COD | RWA | TZA,no
+Cabo Verde,CPV,Africa,491233,4033,Portuguese,CVE,,no
+Cambodia,KHM,Asia,17816143,181035,Khmer,KHR | USD,LAO | THA | VNM,no
+Cameroon,CMR,Africa,29442327,475442,English | French,XAF,CAF | TCD | COG | GNQ | GAB | NGA,no
+Canada,CAN,Americas,41798407,9984670,English | French,CAD,USA,no
+Caribbean Netherlands,BES,Americas,31980,328,English | Dutch | Papiamento,USD,,no
+Cayman Islands,CYM,Americas,90577,264,English,KYD,,no
+Central African Republic,CAF,Africa,5513282,622984,French | Sango,XAF,CMR | TCD | COD | COG | SSD | SDN,no
+Chad,TCD,Africa,20031602,1284000,Arabic | French,XAF,CMR | CAF | LBY | NER | NGA | SDN,no
+Chile,CHL,Americas,20150948,756102,Spanish,CLP,ARG | BOL | PER,no
+China,CHN,Asia,1404890000,9706961,Chinese,CNY,AFG | BTN | MMR | HKG | IND | KAZ | NPL | PRK | KGZ | LAO | MAC | MNG | PAK | RUS | TJK | VNM,no
+Christmas Island,CXR,Oceania,1692,135,English,AUD,,no
+Cocos (Keeling) Islands,CCK,Oceania,593,14,English,AUD,,no
+Colombia,COL,Americas,53399171,1141748,Spanish,COP,BRA | ECU | PAN | PER | VEN,no
+Comoros,COM,Africa,944388,1862,Arabic | French | Ngazidja Comorian,KMF,,no
+Congo,COG,Africa,6332961,342000,French | Kongo | Lingala,XAF,AGO | CMR | CAF | COD | GAB,no
+Cook Islands,COK,Oceania,15040,236,English | Cook Islands Maori,CKD | NZD,,no
+Costa Rica,CRI,Americas,5160700,51100,Spanish,CRC,NIC | PAN,no
+Croatia,HRV,Europe,3874993,56594,Croatian,EUR,BIH | HUN | MNE | SRB | SVN,no
+Cuba,CUB,Americas,9434593,109884,Spanish,CUP,,no
+Curaçao,CUW,Americas,155826,444,English | Dutch | Papiamento,XCG,,no
+Cyprus,CYP,Europe,996600,9251,Greek | Turkish,EUR,,no
+Czechia,CZE,Europe,10903655,78865,Czech | Slovak,CZK,AUT | DEU | POL | SVK,no
+DRC,COD,Africa,116452000,2344858,French | Kongo | Lingala | Luba-Lulua | Swahili,CDF,AGO | BDI | CAF | COG | RWA | SSD | TZA | UGA | ZMB,no
+Denmark,DNK,Europe,6038638,43094,Danish,DKK,DEU,no
+Djibouti,DJI,Africa,1066809,23200,Arabic | French,DJF,ERI | ETH | SOM,no
+Dominica,DMA,Americas,65431,751,English,XCD,,no
+Dominican Republic,DOM,Americas,11532151,48671,Spanish,DOP,HTI,no
+Ecuador,ECU,Americas,18135478,276841,Spanish,USD,COL | PER,no
+Egypt,EGY,Africa,108613296,1002450,Arabic,EGP,ISR | LBY | PSE | SDN,no
+El Salvador,SLV,Americas,6029976,21041,Spanish,USD,GTM | HND,no
+Equatorial Guinea,GNQ,Africa,1795834,28051,French | Portuguese | Spanish,XAF,CMR | GAB,no
+Eritrea,ERI,Africa,3682669,117600,Arabic | English | Tigrinya,ERN,DJI | ETH | SDN,no
+Estonia,EST,Europe,1360745,45227,Estonian,EUR,LVA | RUS,no
+Eswatini,SWZ,Africa,1235549,17364,English | Swazi,SZL | ZAR,MOZ | ZAF,no
+Ethiopia,ETH,Africa,111652998,1104300,Amharic,ETB,DJI | ERI | KEN | SOM | SSD | SDN,no
+Falkland Islands,FLK,Americas,3662,12173,English,FKP,,no
+Faroe Islands,FRO,Europe,56210,1393,Danish | Faroese,DKK | FOK,,no
+Fiji,FJI,Oceania,902623,18272,English | Fijian | Fiji Hindi,FJD,,no
+Finland,FIN,Europe,5662086,338424,Finnish | Swedish,EUR,NOR | SWE | RUS,no
+France,FRA,Europe,69081996,551695,French,EUR,AND | BEL | DEU | ITA | LUX | MCO | ESP | CHE,no
+French Guiana,GUF,Americas,254541,83534,French,EUR,BRA | SUR,no
+French Polynesia,PYF,Oceania,278786,4167,French,XPF,,no
+French Southern and Antarctic Lands,ATF,Antarctic,400,7747,French,EUR,,no
+Gabon,GAB,Africa,2469296,267668,French,XAF,CMR | COG | GNQ,no
+Gambia,GMB,Africa,2422712,10689,English,GMD,SEN,no
+Georgia,GEO,Asia,3657000,69700,Georgian,GEL,ARM | AZE | RUS | TUR,no
+Germany,DEU,Europe,83298787,357114,German,EUR,AUT | BEL | CZE | DNK | FRA | LUX | NLD | POL | CHE,no
+Ghana,GHA,Africa,34378768,238533,English,GHS,BFA | CIV | TGO,no
+Gibraltar,GIB,Europe,38196,6,English,GIP,ESP,no
+Greece,GRC,Europe,10372335,131990,Greek,EUR,ALB | BGR | TUR | MKD,no
+Greenland,GRL,Americas,56945,2166086,Greenlandic,DKK,,no
+Grenada,GRD,Americas,109021,344,English,XCD,,no
+Guadeloupe,GLP,Americas,400132,1628,French,EUR,,no
+Guam,GUM,Oceania,153836,549,Chamorro | English | Spanish,USD,,no
+Guatemala,GTM,Americas,18406359,108889,Spanish,GTQ,BLZ | SLV | HND | MEX,no
+Guernsey,GGY,Europe,64781,78,English | French | Norman,GBP | GGP,,no
+Guinea,GIN,Africa,17521167,245857,French,GNF,CIV | GNB | LBR | MLI | SEN | SLE,no
+Guinea-Bissau,GNB,Africa,1890252,36125,Portuguese | Upper Guinea Crioulo,XOF,GIN | SEN,no
+Guyana,GUY,Americas,956044,214969,English,GYD,BRA | SUR | VEN,no
+Haiti,HTI,Americas,11867032,27750,French | Haitian Creole,HTG,DOM,no
+Heard Island and McDonald Islands,HMD,Antarctic,0,412,English,,,no
+Honduras,HND,Americas,10186738,112492,Spanish,HNL,GTM | SLV | NIC,no
+Hong Kong,HKG,Asia,7498100,1104,English | Chinese,HKD,CHN,no
+Hungary,HUN,Europe,9488428,93028,Hungarian,HUF,AUT | HRV | ROU | SRB | SVK | SVN | UKR,no
+Iceland,ISL,Europe,396500,103000,Icelandic,ISK,,no
+India,IND,Asia,1429404000,3287590,English | Hindi | Tamil,INR,BGD | BTN | MMR | CHN | NPL | PAK,no
+Indonesia,IDN,Asia,288315089,1904569,Indonesian,IDR,TLS | MYS | PNG,no
+Iran,IRN,Asia,87134000,1648195,Persian,IRR,AFG | ARM | AZE | IRQ | PAK | TUR | TKM,no
+Iraq,IRQ,Asia,46118793,438317,Arabic | Aramaic | Central Kurdish,IQD,IRN | JOR | KWT | SAU | SYR | TUR,no
+Ireland,IRL,Europe,5525600,70273,English | Irish,EUR,GBR,no
+Isle of Man,IMN,Europe,84975,572,English | Manx,GBP | IMP,,no
+Israel,ISR,Asia,10296300,20770,Arabic | Hebrew,ILS,EGY | JOR | LBN | PSE | SYR,no
+Italy,ITA,Europe,58943673,301336,Italian | Catalan,EUR,AUT | FRA | SMR | SVN | CHE | VAT,no
+Ivory Coast,CIV,Africa,33293101,322463,French,XOF,BFA | GHA | GIN | LBR | MLI,no
+Jamaica,JAM,Americas,2774538,10991,English | Jamaican Patois,JMD,,no
+Japan,JPN,Asia,122650000,377930,Japanese,JPY,,no
+Jersey,JEY,Europe,104540,116,English | French | Norman,GBP | JEP,,no
+Jordan,JOR,Asia,11937000,89342,Arabic,JOD,IRQ | ISR | PSE | SAU | SYR,no
+Kazakhstan,KAZ,Asia,20633529,2724900,Kazakh | Russian,KZT,CHN | KGZ | RUS | TKM | UZB,no
+Kenya,KEN,Africa,54227015,580367,English | Swahili,KES,ETH | SOM | SSD | TZA | UGA,no
+Kiribati,KIR,Oceania,120740,811,English | Gilbertese,AUD | KID,,no
+Kosovo,UNK,Europe,1582322,10908,Albanian | Serbian,EUR,ALB | MKD | MNE | SRB,no
+Kuwait,KWT,Asia,4881254,17818,Arabic,KWD,IRQ | SAU,no
+Kyrgyzstan,KGZ,Asia,7404300,199951,Kyrgyz | Russian,KGS,CHN | KAZ | TJK | UZB,no
+Laos,LAO,Asia,7745000,236800,Lao,LAK,MMR | KHM | CHN | THA | VNM,no
+Latvia,LVA,Europe,1828600,64559,Latvian,EUR,BLR | EST | LTU | RUS,no
+Lebanon,LBN,Asia,5895466,10452,Arabic | French,LBP,ISR | SYR,no
+Lesotho,LSO,Africa,2116427,30355,English | Sotho,LSL | ZAR,ZAF,no
+Liberia,LBR,Africa,5248621,111369,English,LRD,GIN | CIV | SLE,no
+Libya,LBY,Africa,7539852,1759540,Arabic,LYD,DZA | TCD | EGY | NER | SDN | TUN,no
+Liechtenstein,LIE,Europe,41228,160,German,CHF,AUT | CHE,no
+Lithuania,LTU,Europe,2887761,65300,Lithuanian,EUR,BLR | LVA | POL | RUS,no
+Luxembourg,LUX,Europe,690959,2586,German | French | Luxembourgish,EUR,BEL | FRA | DEU,no
+Macau,MAC,Asia,686500,30,Portuguese | Chinese,MOP,CHN,no
+Madagascar,MDG,Africa,32658977,587041,French | Malagasy,MGA,,no
+Malawi,MWI,Africa,21201635,118484,English | Chichewa,MWK,MOZ | TZA | ZMB,no
+Malaysia,MYS,Asia,34389400,330803,English | Malay,MYR,BRN | IDN | THA,no
+Maldives,MDV,Asia,515132,300,Divehi,MVR,,no
+Mali,MLI,Africa,23929000,1240192,French,XOF,DZA | BFA | GIN | CIV | MRT | NER | SEN,no
+Malta,MLT,Europe,588254,316,English | Maltese,EUR,,no
+Marshall Islands,MHL,Oceania,37548,181,English | Marshallese,USD,,no
+Martinique,MTQ,Americas,378243,1128,French,EUR,,no
+Mauritania,MRT,Africa,4927532,1030700,Arabic,MRU,DZA | MLI | SEN | ESH,no
+Mauritius,MUS,Africa,1240316,2040,English | French | Mauritian Creole,MUR,,no
+Mayotte,MYT,Africa,226915,374,French,EUR,,no
+Mexico,MEX,Americas,131231919,1964375,Spanish,MXN,BLZ | GTM | USA,no
+Micronesia,FSM,Oceania,75817,702,English,USD,,no
+Moldova,MDA,Europe,2365600,33846,Romanian,MDL,ROU | UKR,no
+Monaco,MCO,Europe,38857,2.02,French,EUR,FRA,no
+Mongolia,MNG,Asia,3591120,1564110,Mongolian,MNT,CHN | RUS,no
+Montenegro,MNE,Europe,622902,13812,Montenegrin,EUR,ALB | BIH | HRV | UNK | SRB,no
+Montserrat,MSR,Americas,4386,102,English,XCD,,no
+Morocco,MAR,Africa,37254695,446550,Arabic | Standard Moroccan Tamazight,MAD,DZA | ESH | ESP,no
+Mozambique,MOZ,Africa,34958973,801590,Portuguese,MZN,MWI | ZAF | SWZ | TZA | ZMB | ZWE,no
+Myanmar,MMR,Asia,51375327,676578,Burmese,MMK,BGD | CHN | IND | LAO | THA,no
+Namibia,NAM,Africa,3022401,825615,Afrikaans | German | English | Herero | Hai‖om | Kwangali | Lozi | Ndonga | Tswana,NAD | ZAR,AGO | BWA | ZAF | ZMB,no
+Naoero,NRU,Oceania,11680,21,English | Nauruan,AUD,,no
+Nepal,NPL,Asia,30034040,147181,Nepali,NPR,CHN | IND,no
+Netherlands,NLD,Europe,18192693,41850,Dutch,EUR,BEL | DEU,no
+New Caledonia,NCL,Oceania,264596,18575,French,XPF,,no
+New Zealand,NZL,Oceania,4993923,270467,English | Maori | New Zealand Sign Language,NZD,,no
+Nicaragua,NIC,Americas,6874748,130373,Spanish,NIO,CRI | HND,no
+Niger,NER,Africa,27522750,1267000,French,XOF,DZA | BEN | BFA | TCD | LBY | MLI | NGA,no
+Nigeria,NGA,Africa,223800000,923768,English,NGN,BEN | CMR | TCD | NER,no
+Niue,NIU,Oceania,1681,260,English | Niuean,NZD,,no
+Norfolk Island,NFK,Oceania,2188,36,English | Norfuk,AUD,,no
+North Korea,PRK,Asia,25950000,120538,Korean,KPW,CHN | KOR | RUS,no
+North Macedonia,MKD,Europe,1836713,25713,Macedonian,MKD,ALB | BGR | GRC | UNK | SRB,no
+Northern Cyprus,,Europe,382836,3355,Turkish,TRY,CYP,yes
+Northern Mariana Islands,MNP,Oceania,46078,464,Carolinian | Chamorro | English,USD,,no
+Norway,NOR,Europe,5636904,323802,Norwegian Nynorsk | Norwegian Bokmål | Northern Sami | Lule Sami | Southern Sami,NOK,FIN | SWE | RUS,no
+Oman,OMN,Asia,5454352,309500,Arabic,OMR,SAU | ARE | YEM,no
+Pakistan,PAK,Asia,241499431,881912,English | Urdu,PKR,AFG | CHN | IND | IRN,no
+Palau,PLW,Oceania,16733,459,English | Palauan,USD,,no
+Palestine,PSE,Asia,5557096,6220,Arabic,EGP | ILS | JOD,ISR | EGY | JOR,no
+Panama,PAN,Americas,4064780,75417,Spanish,PAB | USD,COL | CRI,no
+Papua New Guinea,PNG,Oceania,11781559,462840,English | Hiri Motu | Tok Pisin,PGK,IDN,no
+Paraguay,PRY,Americas,6109644,406752,Guarani | Spanish,PYG,ARG | BOL | BRA,no
+Peru,PER,Americas,34157732,1285216,Aymara | Quechua | Spanish,PEN,BOL | BRA | CHL | COL | ECU,no
+Philippines,PHL,Asia,114849400,342353,English | Filipino,PHP,,no
+Pitcairn Islands,PCN,Oceania,35,47,English,NZD,,no
+Poland,POL,Europe,37221000,312679,Polish,PLN,BLR | CZE | DEU | LTU | RUS | SVK | UKR,no
+Portugal,PRT,Europe,11424031,92090,Portuguese,EUR,ESP,no
+Puerto Rico,PRI,Americas,3184195,8870,English | Spanish,USD,,no
+Qatar,QAT,Asia,3370611,11586,Arabic,QAR,SAU,no
+Romania,ROU,Europe,19041322,238391,Romanian,RON,BGR | HUN | MDA | SRB | UKR,no
+Russia,RUS,Europe,146028325,17098242,Russian,RUB,AZE | BLR | CHN | EST | FIN | GEO | KAZ | PRK | LVA | LTU | MNG | NOR | POL | UKR,no
+Rwanda,RWA,Africa,14418145,26338,English | French | Kinyarwanda,RWF,BDI | COD | TZA | UGA,no
+Réunion,REU,Africa,840974,2511,French,EUR,,no
+Saint Barthélemy,BLM,Americas,4255,21,French,EUR,,no
+"Saint Helena, Ascension and Tristan da Cunha",SHN,Africa,53192,394,English,GBP | SHP,,no
+Saint Kitts and Nevis,KNA,Americas,54338,261,English,XCD,,no
+Saint Lucia,LCA,Americas,184100,616,English,XCD,,no
+Saint Martin,MAF,Americas,38659,53,French,EUR,SXM,no
+Saint Pierre and Miquelon,SPM,Americas,5790,242,French,EUR,,no
+Saint Vincent and the Grenadines,VCT,Americas,109296,389,English,XCD,,no
+Samoa,WSM,Oceania,205557,2842,English | Samoan,WST,,no
+San Marino,SMR,Europe,33605,61,Italian,EUR,ITA,no
+Saudi Arabia,SAU,Asia,35325004,2149690,Arabic,SAR,IRQ | JOR | KWT | OMN | QAT | ARE | YEM,no
+Senegal,SEN,Africa,19575061,196722,French,XOF,GMB | GIN | GNB | MLI | MRT,no
+Serbia,SRB,Europe,6532019,88361,Serbian,RSD,BIH | BGR | HRV | HUN | UNK | MKD | MNE | ROU,no
+Seychelles,SYC,Africa,123565,452,Seychellois Creole | English | French,SCR,,no
+Sierra Leone,SLE,Africa,8460512,71740,English,SLE,GIN | LBR,no
+Singapore,SGP,Asia,6208500,710,English | Chinese | Malay | Tamil,SGD,,no
+Sint Maarten,SXM,Americas,58477,34,English | French | Dutch,XCG,MAF,no
+Slovakia,SVK,Europe,5403009,49037,Slovak,EUR,AUT | CZE | HUN | POL | UKR,no
+Slovenia,SVN,Europe,2138751,20273,Slovenian,EUR,AUT | HRV | ITA | HUN,no
+Solomon Islands,SLB,Oceania,828857,28896,English,SBD,,no
+Somalia,SOM,Africa,20305907,637657,Arabic | Somali,SOS,DJI | ETH | KEN,no
+Somaliland,,Africa,4914100,137600,Somali | Arabic | English,SLSH,DJI | ETH | SOM,yes
+South Africa,ZAF,Africa,63015904,1221037,Afrikaans | English | Southern Ndebele | Northern Sotho | Sotho | Swazi | Tswana | Tsonga | Venda | Xhosa | Zulu,ZAR,BWA | LSO | MOZ | NAM | SWZ | ZWE,no
+South Georgia,SGS,Antarctic,32,3903,English,GBP,,no
+South Korea,KOR,Asia,51106229,100210,Korean,KRW,PRK,no
+South Ossetia,,Asia,56520,3900,Ossetic | Russian,RUB,GEO | RUS,yes
+South Sudan,SSD,Africa,12703714,619745,English,SSP,CAF | COD | ETH | KEN | SDN | UGA,no
+Spain,ESP,Europe,49935642,505992,Spanish | Catalan | Basque | Galician | Aranese,EUR,AND | FRA | GIB | PRT | MAR,no
+Sri Lanka,LKA,Asia,21756000,65610,Sinhala | Tamil,LKR,,no
+Sudan,SDN,Africa,53282719,1886068,Arabic | English,SDG,CAF | TCD | EGY | ERI | ETH | LBY | SSD,no
+Suriname,SUR,Americas,616500,163820,Dutch,SRD,BRA | GUF | GUY,no
+Svalbard and Jan Mayen,SJM,Europe,2562,61399,Norwegian,NOK,,no
+Sweden,SWE,Europe,10621103,450295,Swedish,SEK,FIN | NOR,no
+Switzerland,CHE,Europe,9154896,41284,French | Swiss German | Italian | Romansh,CHF,AUT | FRA | ITA | LIE | DEU,no
+Syria,SYR,Asia,26472497,185180,Arabic,SYP,IRQ | ISR | JOR | LBN | TUR,no
+São Tomé and Príncipe,STP,Africa,220372,964,Portuguese,STN,,no
+Taiwan,TWN,Asia,23204000,36193,Chinese,TWD,,no
+Tajikistan,TJK,Asia,10721000,143100,Russian | Tajik,TJS,AFG | CHN | KGZ | UZB,no
+Tanzania,TZA,Africa,70038850,945087,English | Swahili,TZS,BDI | COD | KEN | MWI | MOZ | RWA | UGA | ZMB,no
+Thailand,THA,Asia,70250751,513120,Thai,THB,MMR | KHM | LAO | MYS,no
+Timor-Leste,TLS,Asia,1409452,14874,Portuguese | Tetum,USD,IDN,no
+Togo,TGO,Africa,8095498,56785,French,XOF,BEN | BFA | GHA,no
+Tokelau,TKL,Oceania,1411,12,English | Samoan | Tokelauan,NZD,,no
+Tonga,TON,Oceania,100179,747,English | Tongan,TOP,,no
+Trinidad and Tobago,TTO,Americas,1512779,5130,English,TTD,,no
+Tunisia,TUN,Africa,11992843,163610,Arabic,TND,DZA | LBY,no
+Turkey,TUR,Asia,86092168,783562,Turkish,TRY,ARM | AZE | BGR | GEO | GRC | IRN | IRQ | SYR,no
+Turkmenistan,TKM,Asia,7057841,488100,Russian | Turkmen,TMT,AFG | IRN | KAZ | UZB,no
+Turks and Caicos Islands,TCA,Americas,50828,948,English,USD,,no
+Tuvalu,TUV,Oceania,10643,26,English | Tuvaluan,AUD | TVD,,no
+Uganda,UGA,Africa,45905417,241550,English | Swahili,UGX,COD | KEN | RWA | SSD | TZA,no
+Ukraine,UKR,Europe,28700000,603500,Ukrainian,UAH,BLR | HUN | MDA | POL | ROU | RUS | SVK,no
+United Arab Emirates,ARE,Asia,11027129,83600,Arabic,AED,OMN | SAU,no
+United Kingdom,GBR,Europe,66912637,242900,English,GBP,IRL,no
+United States,USA,Americas,341784857,9372610,English,USD,CAN | MEX,no
+United States Minor Outlying Islands,UMI,Americas,300,34.2,English,USD,,no
+United States Virgin Islands,VIR,Americas,87146,347,English,USD,,no
+Uruguay,URY,Americas,3480601,181034,Spanish,UYU,ARG | BRA,no
+Uzbekistan,UZB,Asia,39047321,447400,Russian | Uzbek,UZS,AFG | KAZ | KGZ | TJK | TKM,no
+Vanuatu,VUT,Oceania,321409,12189,Bislama | English | French,VUV,,no
+Vatican City,VAT,Europe,882,0.44,Italian | Latin,EUR,ITA,no
+Venezuela,VEN,Americas,28633711,916445,Spanish,VES,BRA | COL | GUY,no
+Vietnam,VNM,Asia,102300000,331212,Vietnamese,VND,KHM | CHN | LAO,no
+Wallis and Futuna,WLF,Oceania,11151,142,French,XPF,,no
+Western Sahara,ESH,Africa,510713,266000,Hassaniya Arabic | Spanish,DZD | MAD | MRU,DZA | MRT | MAR,no
+Yemen,YEM,Asia,32684503,527968,Arabic,YER,OMN | SAU,no
+Zambia,ZMB,Africa,23003214,752612,English,ZMW,AGO | BWA | COD | MWI | MOZ | NAM | TZA | ZWE,no
+Zimbabwe,ZWE,Africa,16175966,390757,Barwe | English | Kalanga | Khoisan languages | Ndau | Northern Ndebele | Chichewa | Shona | Sotho | Tonga (Zambia) | Tswana | Tsonga | Venda | Xhosa | Zimbabwean Sign Language,USD | ZWG,BWA | MOZ | ZAF | ZMB,no
+Åland Islands,ALA,Europe,30654,1580,Swedish,EUR,,no
