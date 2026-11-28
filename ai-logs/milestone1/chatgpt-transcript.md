@@ -82,3 +82,59 @@ For each of the 30 flagged values, check three things:
 3. **Signs of an error.** Investigate large discrepancies. For example, a value close to **1,000 times** the reference estimate suggests checking whether one source reports people and the other reports thousands.
 
 Keeping the 30 rows while you review them is reasonable. If all you’ve checked so far is the IQR result, your report can say: **“The IQR rule flagged 30 population values. We retained them because an extreme value alone was insufficient evidence of a data error.”**
+
+##  Code review after implementation
+
+My teammate and I have written our Milestone 1 Python pipeline. Could you review the attached scripts and answer these questions
+1. In extract.py, how does the pagination loop fetch all the records, and what makes it stop?
+2. In flatten.py, how do we turn nested fields such as languages, currencies, and borders into CSV columns?
+3. In inspectdata.py and clean.py, which issues do we detect, which values do we change, and why do we flag missing country codes while keeping those rows?
+4. In charts.py, where exactly do we filter out zero populations, and which charts are affected?
+Please point to the relevant lines, explain what they do, and flag any issue you see. I want to understand and explain our implementation. Please leave the code as written
+
+https://github.com/Husam-Yaseen/rest-countries-data-engineering
+
+### ChatGPT
+
+
+I reviewed all five scripts at [commit `e63980b`](https://github.com/Husam-Yaseen/rest-countries-data-engineering/tree/e63980b927ca909a6e9683fe807ba2719976d3aa) and checked the committed JSON and CSV. **Both datasets contain 254 records.** The four records with missing country codes and the two with zero population are all present in the cleaned CSV. Only two charts explicitly filter on population.
+
+### 1. How `extract.py` fetches every page
+
+The loop starts at `offset = 0` and requests up to 100 records. After each response, it reads `data["objects"]` and appends those records to `countries`. **The normal stop condition is `data["meta"]["more"]` becoming false.** The script appends the final page *before* checking that flag, so it keeps the last batch even when it contains fewer than 100 records. [extract.py, lines 7–30](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/extract.py#L7-L30)
+
+If more records remain, `offset += len(page)` advances by the number actually received. If the API says more records remain but returns an empty page, the script raises an error because the offset cannot advance. **One limitation:** the script prints the downloaded and expected totals but never checks that they match. It then saves the combined list of country objects as JSON. [extract.py, lines 29–45](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/extract.py#L29-L45)
+
+### 2. How `flatten.py` turns nested fields into columns
+
+The script writes one CSV row per country. Lines 18–22 select individual values such as the common name, alpha-3 code, and area. Lines 23–25 handle fields that can contain several values. [flatten.py, lines 11–26](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/flatten.py#L11-L26)
+
+| CSV column | Line | What goes into one cell |
+|---|---:|---|
+| `languages` | 23 | The `name` from each language object, joined with ` \| `. |
+| `currencies` | 24 | The `code` from each currency object, joined with the same separator. |
+| `borders` | 25 | The border codes joined directly, because the list already contains strings. |
+
+The `or []` fallback makes an absent field, a `null`, and an empty list all produce a blank cell. **For your actual snapshot, all 86 blank border cells came from explicit empty lists.** Every raw record had a `borders` field, and the other 168 had populated lists. You can therefore say, “The API listed no land neighbors for 86 records.” [Raw JSON](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/countries_raw.json)
+
+### 3. What `inspectdata.py` detects and what `clean.py` changes
+
+| Lines | Actual behavior |
+|---|---|
+| [inspectdata.py, 8–17](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/inspectdata.py#L8-L17) | Counts rows and blank cells in every column. Checks repeated **nonblank** codes after trimming whitespace. The comparison is case-sensitive, so `abc` and `ABC` would pass this check even though cleaning would make them identical. |
+| [inspectdata.py, 21–46](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/inspectdata.py#L21-L46) | Checks whether population and area can be read as finite, nonnegative numbers. Zero is valid here. For valid values, it prints the minimum, median, maximum, and the count outside the 1.5 × IQR bounds. Your 30 population outliers are a **reported count**. The script does not attach an outlier flag to individual rows. |
+| [clean.py, 8–18](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/clean.py#L8-L18) | Strips leading and trailing whitespace from every cell, uppercases the country code, and adds `code_missing` as `yes` or `no`. Line 16 writes every row. Population and area receive only whitespace trimming, so zeros and outliers are retained. |
+
+**Why keep rows with missing codes?** A missing code affects operations that need that identifier, such as joining another dataset by ISO code. The row can still contribute to a regional count or a population chart. The flag lets you identify those rows before a join while preserving their other data. In your CSV, the four flagged records are Abkhazia, Northern Cyprus, Somaliland, and South Ossetia. [Cleaned CSV](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/countries_clean.csv)
+
+### 4. Exactly where `charts.py` excludes zero populations
+
+| Chart | Population filter | What happens |
+|---|---|---|
+| Records by region | None | Counts every row, including both zero-population records. [Lines 6–16](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/charts.py#L6-L16) |
+| Top 10 by population | None | Sorts all rows by population and takes the first ten. The two zeros fall outside the top ten through ranking. [Lines 18–31](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/charts.py#L18-L31) |
+| Area distribution | None | Line 36 checks **area > 0** before taking `log10(area)`. Population plays no role. [Lines 35–44](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/charts.py#L35-L44) |
+| Area vs. population scatter plot | **Line 50** | Keeps a point only if **both** area and population are positive, because both axes use logarithmic scales. [Lines 46–65](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/charts.py#L46-L65) |
+| Population by region box plot | **Line 70** | Adds only positive populations to each region’s group. The population axis uses a logarithmic scale. [Lines 66–83](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/charts.py#L66-L83) |
+
+In this snapshot, **Bouvet Island** and **Heard Island and McDonald Islands** have zero population, and every record has positive area. The scatter plot and box plot therefore each use **252 of 254 records**. One detail worth mentioning when presenting the results is that the regional box plots summarize **positive-population records**. Including zeros would change the input to those regional statistics. [Cleaned CSV](https://github.com/Husam-Yaseen/rest-countries-data-engineering/blob/e63980b927ca909a6e9683fe807ba2719976d3aa/countries_clean.csv)
